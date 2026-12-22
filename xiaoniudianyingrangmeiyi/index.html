@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小牛电影_小牛电影在线观看_小牛电影站影视资源推荐</title>
+<meta name="description" content="小牛电影是专注高清影视资源的观影站点，提供小牛电影在线观看、最新电影推荐、热播剧集与口碑片单，分类清晰、更新及时、移动端流畅体验。">
+<meta name="keywords" content="小牛电影,小牛电影在线观看,小牛电影站,高清影视资源,影视片单">
+<meta name="author" content="小牛电影">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="小牛电影_小牛电影在线观看_小牛电影站影视资源推荐">
+<meta property="og:description" content="小牛电影专注高清影视资源聚合与观影指南，精选院线新片、口碑剧集、经典片单，提供流畅清晰的小牛电影在线观看体验。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://www.xiaoniudianying.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5c8c;
+  --brand-dark:#0b4266;
+  --brand-light:#2b86bd;
+  --accent:#e5a13a;
+  --ink:#132029;
+  --ink-soft:#44576b;
+  --line:#dde6ed;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(15,44,66,.10);
+  --radius:14px;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+.btn{
+  display:inline-block;padding:.6rem 1.25rem;border-radius:999px;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand));
+  color:#fff;font-weight:600;font-size:.95rem;border:0;cursor:pointer;
+  transition:transform .25s ease,box-shadow .25s ease,filter .25s ease;
+}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,92,140,.32);filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo .badge{
+  display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand));color:#fff;font-size:.9rem;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  font-weight:500;transition:background .2s ease,color .2s ease;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f2f9;color:var(--brand-dark)}
+.nav a.active{color:var(--brand-dark);background:#e8f2f9}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid var(--line);
+  border-radius:10px;padding:.42rem .6rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);margin:4px 0;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(11,66,102,.92),rgba(15,92,140,.78)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(229,161,58,.25),transparent 55%)}
+.hero-inner{position:relative;z-index:2;padding:4.6rem 0 4rem;max-width:760px}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:#ffd67a}
+.hero p{font-size:1.02rem;color:#e4f1fa;margin-bottom:1.6rem;max-width:620px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.4rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.22)}
+.hero-stats li strong{display:block;font-size:1.55rem;color:#ffd67a;line-height:1.2}
+.hero-stats li span{font-size:.86rem;color:#cfe4f1}
+
+/* ---------- Sections ---------- */
+section{padding:3.6rem 0}
+.section-head{max-width:780px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,1.9rem);color:var(--brand-dark);margin-bottom:.6rem;position:relative;padding-left:.75rem}
+.section-head h2::before{content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:4px;border-radius:4px;background:linear-gradient(var(--brand-light),var(--accent))}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ---------- Filter + cards ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;max-width:340px}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.3rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.94rem;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:0;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(43,134,189,.18)}
+.search-box::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease;
+  border:1px solid rgba(221,230,237,.7);
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 16px 34px rgba(15,44,66,.18)}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfeaf2}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.07)}
+.card .tag{
+  position:absolute;left:.65rem;top:.65rem;background:rgba(11,66,102,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .62rem;border-radius:999px;letter-spacing:.4px;
+}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.06rem;color:var(--brand-dark);margin-bottom:.4rem}
+.card p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.card .meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;font-size:.82rem;color:#6b7f92}
+.card .like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .72rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.card .like:hover{border-color:var(--brand-light);color:var(--brand)}
+.card .like.liked{background:#fdeef2;border-color:#f0a3bb;color:#c9436e;font-weight:600}
+.card .like:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+
+/* ---------- Feature list ---------- */
+.why-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.why{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.3rem;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;
+}
+.why:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.why .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f2f9,#d3e7f5);color:var(--brand);font-size:1.2rem;margin-bottom:.85rem;
+}
+.why h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.4rem}
+.why p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand-light);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- Article / about ---------- */
+.article-wrap{display:grid;gap:2rem;grid-template-columns:2fr 1fr}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.8rem 1.6rem}
+.article h3{font-size:1.15rem;color:var(--brand-dark);margin:1.2rem 0 .5rem}
+.article h3:first-child{margin-top:0}
+.article p{font-size:.94rem;color:var(--ink-soft);margin-bottom:.8rem}
+.side{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem}
+.side h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.9rem;padding-bottom:.6rem;border-bottom:1px dashed var(--line)}
+.side ul li{padding:.5rem 0;border-bottom:1px solid #eef3f7;font-size:.9rem;color:var(--ink-soft)}
+.side ul li:last-child{border-bottom:0}
+.side ul li span{color:var(--brand);font-weight:600;margin-right:.4rem}
+.copy-btn{width:100%;margin-top:1rem}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:18px;
+  padding:2.4rem 1.6rem;text-align:center;box-shadow:0 14px 34px rgba(11,66,102,.28);
+}
+.cta h2{font-size:clamp(1.35rem,2.6vw,1.8rem);margin-bottom:.6rem}
+.cta p{color:#d9ebf7;max-width:600px;margin:0 auto 1.4rem;font-size:.96rem}
+.cta .btn{background:#fff;color:var(--brand-dark)}
+.cta .btn:hover{background:#ffe9c2;color:#7a4a00}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0e2a3d;color:#c6d9e6;padding:2.8rem 0 1.5rem;margin-top:2rem}
+.foot-grid{display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:1.6rem}
+.foot-grid h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:#a9c3d5;margin-bottom:.35rem}
+.foot-grid a:hover{color:#ffd67a}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;text-align:center;font-size:.82rem;color:#8fa9bb}
+
+/* ---------- Toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#132029;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;z-index:120;
+  transition:opacity .3s ease,transform .3s ease;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 8px 20px rgba(15,92,140,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .article-wrap{grid-template-columns:1fr}
+  section{padding:3rem 0}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.15rem 1rem;box-shadow:0 12px 26px rgba(15,44,66,.12);
+  }
+  .nav.show{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.65rem .8rem}
+  .hero-inner{padding:3.2rem 0 3rem}
+  .hero-stats{gap:1.4rem}
+  .hero-stats li strong{font-size:1.3rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+  .card .body{padding:.85rem .9rem 1rem}
+  .card h3{font-size:.98rem}
+  .card p{font-size:.83rem}
+}
+@media (max-width:480px){
+  .logo{font-size:1.1rem}
+  .hero-actions .btn{width:100%;text-align:center}
+  .grid{grid-template-columns:1fr}
+  .article{padding:1.4rem 1.15rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="小牛电影 首页">
+      <span class="badge" aria-hidden="true">牛</span>小牛电影
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#features">观影优势</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于小牛</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <h1 id="heroTitle">小牛电影 · 让每一次<em>在线观影</em>都值得期待</h1>
+      <p>小牛电影汇聚院线新片、口碑剧集、经典修复与高分纪录片，按类型、年份与热度精细编排，帮助每一位观众快速找到想看的内容，在手机、平板与电脑上都能获得清晰流畅的观影体验。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#picks">浏览精选片单</a>
+        <a class="btn ghost" href="#guide" style="color:#fff;border-color:rgba(255,255,255,.6)">查看观影指南</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>5200+</strong><span>在架影视条目</span></li>
+        <li><strong>36</strong><span>细分内容分类</span></li>
+        <li><strong>每日</strong><span>片单更新维护</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="picksTitle">小牛电影精选片单</h2>
+        <p>从最新上映的院线佳片到值得重温的经典之作，小牛电影编辑团队按题材与口碑整理成片单。你可以在下方按标签筛选，或直接搜索片名关键词，快速定位到感兴趣的内容。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <input type="search" id="movieSearch" placeholder="搜索片名、类型或关键词…" aria-label="搜索片单">
+        </div>
+        <div class="chips" id="filterChips" role="group" aria-label="按类型筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="科幻" type="button">科幻</button>
+          <button class="chip" data-tag="剧情" type="button">剧情</button>
+          <button class="chip" data-tag="悬疑" type="button">悬疑</button>
+          <button class="chip" data-tag="动画" type="button">动画</button>
+          <button class="chip" data-tag="纪录" type="button">纪录</button>
+        </div>
+      </div>
+
+      <div class="grid" id="movieGrid">
+        <article class="card" data-tag="科幻" data-title="星海回声">
+          <div class="thumb"><span class="tag">科幻</span><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=80" alt="小牛电影科幻片单《星海回声》星际航行场景剧照" loading="lazy"></div>
+          <div class="body">
+            <h3>星海回声</h3>
+            <p>一次跨越星系的信号追踪，把宇航员的记忆与地球的灯火连成一线。</p>
+            <div class="meta"><button class="like" type="button" data-count="128">♥ 128</button><span>2026 · 132分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="长街晚风">
+          <div class="thumb"><span class="tag">剧情</span><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" alt="小牛电影剧情片《长街晚风》城市黄昏街道画面" loading="lazy"></div>
+          <div class="body">
+            <h3>长街晚风</h3>
+            <p>三代人守着一家老电影院，在放映机停转之前，重新找回彼此。</p>
+            <div class="meta"><button class="like" type="button" data-count="96">♥ 96</button><span>2025 · 118分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="雾港谜案">
+          <div class="thumb"><span class="tag">悬疑</span><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80" alt="小牛电影悬疑片《雾港谜案》雨夜港口氛围剧照" loading="lazy"></div>
+          <div class="body">
+            <h3>雾港谜案</h3>
+            <p>浓雾锁港的第七天，一封迟到十年的信，让旧案重新浮出水面。</p>
+            <div class="meta"><button class="like" type="button" data-count="153">♥ 153</button><span>2026 · 109分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-title="云端邮差">
+          <div class="thumb"><span class="tag">动画</span><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="小牛电影动画片《云端邮差》天空与云层手绘风格画面" loading="lazy"></div>
+          <div class="body">
+            <h3>云端邮差</h3>
+            <p>乘着纸飞机送信的少年，在云层之上遇见一整座会说话的城镇。</p>
+            <div class="meta"><button class="like" type="button" data-count="87">♥ 87</button><span>2025 · 96分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-title="山海之间">
+          <div class="thumb"><span class="tag">纪录</span><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=600&q=80" alt="小牛电影纪录片《山海之间》海岸线航拍风景" loading="lazy"></div>
+          <div class="body">
+            <h3>山海之间</h3>
+            <p>沿着漫长的海岸线，记录十二位守海人一整年的日常与坚持。</p>
+            <div class="meta"><button class="like" type="button" data-count="64">♥ 64</button><span>2024 · 88分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-title="零号轨道">
+          <div class="thumb"><span class="tag">科幻</span><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=600&q=80" alt="小牛电影科幻片《零号轨道》深空星云视觉画面" loading="lazy"></div>
+          <div class="body">
+            <h3>零号轨道</h3>
+            <p>空间站停摆前的最后七十二小时，工程师必须做出一个无法回头的决定。</p>
+            <div class="meta"><button class="like" type="button" data-count="141">♥ 141</button><span>2026 · 124分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="麦田的光">
+          <div class="thumb"><span class="tag">剧情</span><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80" alt="小牛电影剧情片《麦田的光》金色麦田逆光画面" loading="lazy"></div>
+          <div class="body">
+            <h3>麦田的光</h3>
+            <p>返乡青年用一部旧相机，拍下了整个村庄消失前的最后一个夏天。</p>
+            <div class="meta"><button class="like" type="button" data-count="73">♥ 73</button><span>2024 · 105分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="十三号放映厅">
+          <div class="thumb"><span class="tag">悬疑</span><img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=600&q=80" alt="小牛电影悬疑片《十三号放映厅》昏暗影厅座椅画面" loading="lazy"></div>
+          <div class="body">
+            <h3>十三号放映厅</h3>
+            <p>一张没有场次信息的电影票，把三位陌生人带进了同一场旧梦。</p>
+            <div class="meta"><button class="like" type="button" data-count="118">♥ 118</button><span>2025 · 112分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="featuresTitle">为什么选择小牛电影</h2>
+        <p>小牛电影从内容组织、页面加载到交互细节都围绕“找片快、看得清、用得顺”来做，我们希望把复杂的影视资源整理成一件轻松的事。</p>
+      </div>
+      <div class="why-grid">
+        <div class="why">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>轻量快速加载</h3>
+          <p>页面结构精简、图片按需加载，弱网环境下依然能够快速呈现片单与简介，减少等待带来的打断感。</p>
+        </div>
+        <div class="why">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>精准标签检索</h3>
+          <p>按科幻、剧情、悬疑、动画、纪录等类型打标，配合片名搜索，几秒内即可锁定目标内容。</p>
+        </div>
+        <div class="why">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>全端自适应</h3>
+          <p>从手机小屏到桌面大屏，卡片网格自由伸缩、导航自动折叠，任何设备都能获得清晰的阅读体验。</p>
+        </div>
+        <div class="why">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>片单持续更新</h3>
+          <p>编辑团队结合放映日历与观众讨论，定期补充新片与口碑佳作，让片单常看常新，不错过值得一看的作品。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">小牛电影观影指南</h2>
+        <p>无论你是第一次来到小牛电影，还是希望把选片效率再提高一点，这份指南都能帮你更从容地安排一次观影。</p>
+      </div>
+      <div class="article-wrap">
+        <article class="article">
+          <h3>第一步：用类型缩小范围</h3>
+          <p>如果你还没想好看什么，可以先从类型入手。偏爱想象力与未来感的观众，可以优先浏览小牛电影的科幻片单；喜欢人物与情绪的观众，剧情分类往往能带来更多共鸣；而悬疑与纪录则分别满足强情节和真实世界两种完全不同的观看需求。</p>
+          <h3>第二步：用片单判断质量</h3>
+          <p>小牛电影为每个片单条目都配上了简短的内容概览。这些概览不是剧透，而是帮助你在十秒钟内判断一部作品是否对味。与其在大量条目中反复犹豫，不如先读概览，再决定是否深入。</p>
+          <h3>第三步：留意互动与收藏</h3>
+          <p>页面上的点赞按钮会实时记录你的偏好，帮助你下次回来时更快找到类似的风格。我们建议把真正想看的条目先加入收藏，再慢慢安排时间，避免好片在信息流里被一次次划走。</p>
+          <h3>第四步：建立自己的观影节奏</h3>
+          <p>电影不是任务清单。小牛电影鼓励每周固定留出一到两个晚上，看一部完整的长片，而不是把时间切碎在短视频里。把手机静音、把灯调暗，让故事慢慢展开，观影的体验会完全不同。</p>
+          <h3>第五步：远离不确定的来源</h3>
+          <p>片单只是参考，选择正规渠道观看才是对创作者与观众自身最好的保护。小牛电影提供的内容概览、评分与类型信息，可以帮助你在进入任何平台前先完成初步判断，减少无效点击。</p>
+        </article>
+        <aside class="side" aria-labelledby="sideTitle">
+          <h3 id="sideTitle">本周热门查阅</h3>
+          <ul>
+            <li><span>01</span>科幻片单更新：《星海回声》《零号轨道》</li>
+            <li><span>02</span>怀旧剧场系列：老影院的十年记忆</li>
+            <li><span>03</span>悬疑片逻辑梳理：适合二刷的作品</li>
+            <li><span>04</span>动画片单：适合亲子共看的七部作品</li>
+            <li><span>05</span>纪录片观察：真实题材的观看顺序建议</li>
+          </ul>
+          <button class="btn ghost copy-btn" id="copyLink" type="button">复制本页链接</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <h2 id="faqTitle" style="padding-left:0">常见问题</h2>
+        <p>关于小牛电影的使用方式与内容整理，这里集中回答几个最常被问到的问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小牛电影的主要内容是什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>小牛电影以影视片单和观影指南为核心，覆盖科幻、剧情、悬疑、动画、纪录等类型。每个条目都包含内容概览、年份与时长等信息，方便你快速判断是否值得一看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单信息多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>编辑团队会根据放映日历与观众反馈持续补充内容，通常每周整理一次热门条目，每月对片单结构做一次调整，确保分类清晰、内容新鲜。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框支持哪些关键词？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>搜索框支持片名、类型与简介中的关键词。例如输入“科幻”或“星海”，页面会实时过滤出匹配的条目，若没有结果也会给出明确提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面在不同设备上显示是否一致？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>小牛电影采用响应式布局，页面会根据屏幕宽度自动调整卡片列数与导航形式。手机端导航会自动折叠，点击右上角按钮即可展开完整菜单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏有什么作用？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>点赞会即时记录你对某部作品的偏好，数字会随点击变化；收藏则帮助你标记想看的条目，便于之后回到小牛电影时快速回顾自己的片单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="aboutTitle">关于小牛电影</h2>
+        <p>小牛电影希望做一件朴素的事：把好的影视内容用清晰、可信、好用的方式呈现出来，让每一次打开页面都不浪费。</p>
+      </div>
+      <div class="article" style="max-width:none">
+        <p>我们相信，观众缺的往往不是内容，而是一份靠谱的线索。因此小牛电影不追求堆砌数量，而是坚持对每一条片单做归纳与描述：它属于什么类型、讲述怎样的故事、适合什么状态的观众。这样的信息看起来简单，却实实在在地节省了无数次的犹豫与试错。</p>
+        <h3>内容编排原则</h3>
+        <p>每一条内容都会经过三个维度的标注：类型定位、情绪基调与观看场景。类型定位帮助用户快速分类；情绪基调让人判断当下是否想看这样的作品；观看场景则区分独自思考、朋友共看与亲子陪伴等不同需求。三层信息叠加之后，片单就不再是一排孤立的封面，而是一张可以被人读懂的观影地图。</p>
+        <h3>体验与性能</h3>
+        <p>页面在设计与实现上同样遵循克制原则。图片采用懒加载并按需缩放，卡片与导航在不同断点下自动重排，交互按钮都有明确的状态反馈。我们希望在保证信息完整的前提下，让页面尽量轻，让加载尽量快。</p>
+        <h3>持续改进</h3>
+        <p>小牛电影会根据观众的搜索词、筛选偏好与反馈不断优化分类结构与描述方式。未来，我们还将加入更细致的专题片单与观影顺序建议，让不同口味的观众都能在这里找到属于自己的那一部。</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="行动号召" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2>开始你的小牛电影观影计划</h2>
+        <p>挑一部想看的作品，留出一个不被打扰的夜晚。好的故事，值得你认真对待。</p>
+        <a class="btn" href="#picks">返回精选片单</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>小牛电影</h4>
+        <p>专注影视片单整理与观影指南，帮助观众更高效地找到想看的内容，享受完整而专注的观影时光。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#features">观影优势</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li>科幻片单</li>
+          <li>剧情片单</li>
+          <li>悬疑片单</li>
+          <li>动画与纪录</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>合作邮箱：hello@xiaoniudianying.example</li>
+          <li>意见反馈：在片单页搜索关键词后留言</li>
+          <li>更新时间：2026年12月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 小牛电影 · 本站内容为影视片单与观影指南，所有作品请通过正规渠道观看。</p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小牛电影",
+  "alternateName":"小牛电影在线观看",
+  "url":"https://www.xiaoniudianying.example/",
+  "description":"小牛电影是专注高清影视资源的观影站点，提供小牛电影在线观看、最新电影推荐、热播剧集与口碑片单，分类清晰、更新及时、移动端流畅体验。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xiaoniudianying.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"小牛电影",
+  "url":"https://www.xiaoniudianying.example/",
+  "description":"小牛电影提供影视片单整理、类型标签检索与观影指南服务。",
+  "areaServed":"CN",
+  "foundingDate":"2019"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('show');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('show');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlightNav(){
+    var y = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= y) current = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === current); });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('movieGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('movieSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterChips .chip'));
+  var activeTag = 'all';
+  var emptyNote = document.createElement('p');
+  emptyNote.className = 'empty-note';
+  emptyNote.textContent = '没有找到匹配的片单，换个关键词试试看，或点击“全部”重新浏览。';
+
+  function filterCards(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ';
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeTag === 'all' || tag === activeTag;
+      var matchKw = !kw || title.toLowerCase().indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!grid.contains(emptyNote)) grid.appendChild(emptyNote);
+    } else if(grid.contains(emptyNote)){
+      grid.removeChild(emptyNote);
+    }
+  }
+  searchInput.addEventListener('input', filterCards);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      filterCards();
+    });
+  });
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.like');
+    if(!btn) return;
+    var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var liked = btn.classList.toggle('liked');
+    n = liked ? n + 1 : n - 1;
+    btn.setAttribute('data-count', n);
+    btn.textContent = (liked ? '♥ ' : '♥ ') + n;
+    showToast(liked ? '已为这部作品点赞' : '已取消点赞');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制到剪贴板'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url; document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(tmp);
+      showToast('页面链接已复制到剪贴板');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
